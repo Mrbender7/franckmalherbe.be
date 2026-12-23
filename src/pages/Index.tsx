@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useLanguage } from "@/i18n/LanguageContext";
 import insudoseLogo from "@/assets/insudose-logo.jpg.asset.json";
 import insudoseApk from "@/assets/insudose-1.1.1.apk.asset.json";
+import collectionLogo from "@/assets/collection-sphere-logo.png.asset.json";
 
 const FadeInOnScroll = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
   <motion.div
@@ -156,8 +157,24 @@ const Index = () => {
             </div>
             </FadeInOnScroll>
 
-            {/* Night Sphere */}
+            {/* Collection Sphere */}
             <FadeInOnScroll delay={0.3}>
+            <div className="glass-card p-10 rounded-2xl space-y-5">
+              <div className="flex items-center gap-3">
+                <img src={collectionLogo.url} alt="Collection Sphere" className="w-12 h-12 rounded-lg object-contain" />
+                <h3 className="text-2xl font-bold gradient-text">Collection Sphere</h3>
+              </div>
+              <p className="text-muted-foreground text-base leading-relaxed">
+                {t("collection.desc")}
+              </p>
+              <div className="pt-2">
+                <GooglePlayBadge />
+              </div>
+            </div>
+            </FadeInOnScroll>
+
+            {/* Night Sphere */}
+            <FadeInOnScroll delay={0.4}>
             <div className="glass-card p-10 rounded-2xl space-y-5">
               <div className="flex items-center gap-3">
                 <img src="/logo_nightsphere.png" alt="Night Sphere" className="w-12 h-12 rounded-lg object-contain" />

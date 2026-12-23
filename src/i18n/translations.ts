@@ -30,6 +30,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "podcast.visit": "Visiter podcast.radiosphere.be ↗",
 
     // NightSphere
+    "collection.desc": "Gestionnaire numérique de collections physiques : CD, livres, mangas, jeux vidéo, DVD, Blu-ray, vinyles et bien plus encore.",
     "night.desc": "Gestionnaire d'ambiances et de cycles lumineux. Respect circadien sans tracking cloud.",
 
     // Parcours
@@ -158,6 +159,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "radio.visit": "Visit radiosphere.be ↗",
     "podcast.desc": "The complete audio ecosystem of Radio Sphere. Sovereign podcast creation, editing and distribution.",
     "podcast.visit": "Visit podcast.radiosphere.be ↗",
+    "collection.desc": "Digital manager for physical collections: CDs, books, manga, video games, DVDs, Blu-rays, vinyl records and much more.",
     "night.desc": "Ambient lighting and circadian cycle manager. Circadian-friendly with no cloud tracking.",
     "parcours.title": "Background",
     "parcours.subtitle": "State Archives (since 2000)",
@@ -276,6 +278,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "radio.visit": "Bezoek radiosphere.be ↗",
     "podcast.desc": "Het complete audio-ecosysteem van Radio Sphere. Soevereine creatie, bewerking en distributie van podcasts.",
     "podcast.visit": "Bezoek podcast.radiosphere.be ↗",
+    "collection.desc": "Digitale beheerder voor fysieke collecties: cd’s, boeken, manga’s, videogames, dvd’s, Blu-rays, vinylplaten en nog veel meer.",
     "night.desc": "Beheerder van sfeerverlichting en circadiane cycli. Circadiaan-vriendelijk zonder cloud-tracking.",
     "parcours.title": "Achtergrond",
     "parcours.subtitle": "Rijksarchief (sinds 2000)",
@@ -394,6 +397,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "radio.visit": "Besuchen Sie radiosphere.be ↗",
     "podcast.desc": "Das vollständige Audio-Ökosystem von Radio Sphere. Souveräne Erstellung, Bearbeitung und Verbreitung von Podcasts.",
     "podcast.visit": "Besuchen Sie podcast.radiosphere.be ↗",
+    "collection.desc": "Digitaler Manager für physische Sammlungen: CDs, Bücher, Manga, Videospiele, DVDs, Blu-rays, Schallplatten und vieles mehr.",
     "night.desc": "Manager für Stimmungsbeleuchtung und zirkadiane Zyklen. Zirkadian-freundlich ohne Cloud-Tracking.",
     "parcours.title": "Werdegang",
     "parcours.subtitle": "Staatsarchiv (seit 2000)",
