@@ -32,6 +32,23 @@ jobs:
       - name: Build
         run: bun run build
 
+      - name: Include Insudose assets for GitHub Pages
+        run: |
+          bun -e '
+          import { mkdir, readFile, writeFile } from "node:fs/promises";
+          import { dirname } from "node:path";
+          for (const name of ["insudose-logo.jpg.asset.json", "insudose-1.1.1.apk.asset.json"]) {
+            const asset = JSON.parse(await readFile(`src/assets/${name}`, "utf8"));
+            const response = await fetch(`https://id-preview--5bbeaaba-7da7-4025-aef9-eaf29991fc8f.lovable.app${asset.url}`);
+            if (!response.ok) throw new Error(`Asset download failed: ${name} (${response.status})`);
+            const bytes = new Uint8Array(await response.arrayBuffer());
+            if (bytes.length !== asset.size) throw new Error(`Asset size mismatch: ${name}`);
+            const destination = `dist${asset.url}`;
+            await mkdir(dirname(destination), { recursive: true });
+            await writeFile(destination, bytes);
+          }
+          '
+
       - uses: actions/configure-pages@v4
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

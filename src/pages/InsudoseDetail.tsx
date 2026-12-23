@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import { useLanguage } from "@/i18n/LanguageContext";
+import insudoseLogo from "@/assets/insudose-logo.jpg.asset.json";
+import insudoseApk from "@/assets/insudose-1.1.1.apk.asset.json";
 
 const InsudoseDetail = () => {
   const { t } = useLanguage();
@@ -14,7 +16,7 @@ const InsudoseDetail = () => {
 
         <header className="space-y-4">
           <div className="flex items-center gap-4">
-            <img src="/logo_insudose.png" alt="Insudose Pro" className="w-14 h-14 rounded-xl object-contain" />
+            <img src={insudoseLogo.url} alt="Insudose Pro" className="w-14 h-14 rounded-xl object-contain" />
             <div>
               <h1 className="text-3xl md:text-4xl font-black tracking-tight gradient-text">
                 Insudose Pro
@@ -124,7 +126,7 @@ const InsudoseDetail = () => {
         {/* CTA */}
         <div className="text-center space-y-4">
           <p className="text-muted-foreground serif-italic">{t("insudoseDetail.cta")}</p>
-          <a href="/InsudosePro_v2.apk" download className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity">
+          <a href={insudoseApk.url} download="Insudose_pro_1.1.1.apk" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity">
             <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             {t("insudose.download")}
           </a>
