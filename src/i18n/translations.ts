@@ -26,7 +26,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "radio.visit": "Visiter radiosphere.be ↗",
 
     // Podcast
-    "podcast.desc": "L'écosystème audio complet de Radio Sphere. Création, édition et distribution souveraines de podcasts.",
+    "podcast.desc": "Le lecteur de podcasts gratuit, sans publicité et respectueux de votre vie privée. Accédez à des millions de podcasts, ajoutez vos flux RSS privés, téléchargez automatiquement vos épisodes pour les écouter hors ligne et diffusez-les via Android Auto ou Chromecast. Aucun compte requis : vos abonnements et réglages restent sur votre téléphone.",
     "podcast.visit": "Visiter podcast.radiosphere.be ↗",
 
     // NightSphere
@@ -158,7 +158,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.disclaimer": "Disclaimer →",
     "radio.desc": "Alternative digital radio broadcasting platform. For committed, independent and free radio! \n\nWelcome to the official version of RadioSphere.be! Enjoy more than 70,000 ad-free radio stations and discover our exclusive feature: the TimeBack Machine. Performance improvements and overall optimisations for a perfect listening experience.",
     "radio.visit": "Visit radiosphere.be ↗",
-    "podcast.desc": "The complete audio ecosystem of Radio Sphere. Sovereign podcast creation, editing and distribution.",
+    "podcast.desc": "The free, ad-free podcast player that protects your privacy. Access millions of podcasts, add your private RSS feeds, automatically download episodes for offline listening, and stream via Android Auto or Chromecast. No account required: your subscriptions and settings stay on your phone.",
     "podcast.visit": "Visit podcast.radiosphere.be ↗",
     "collection.desc": "Digital manager for physical collections: CDs, books, manga, video games, DVDs, Blu-rays, vinyl records and much more.",
     "night.desc": "Ambient lighting and circadian cycle manager. Circadian-friendly with no cloud tracking.",
@@ -278,7 +278,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.disclaimer": "Vrijwaring →",
     "radio.desc": "Alternatief digitaal radioplatform. Voor geëngageerde, onafhankelijke en gratis radio! \n\nWelkom bij de officiële versie van RadioSphere.be! Geniet van meer dan 70.000 radiozenders zonder reclame en ontdek onze exclusieve functie: de TimeBack Machine. Betere prestaties en algemene optimalisaties voor een perfecte luisterervaring.",
     "radio.visit": "Bezoek radiosphere.be ↗",
-    "podcast.desc": "Het complete audio-ecosysteem van Radio Sphere. Soevereine creatie, bewerking en distributie van podcasts.",
+    "podcast.desc": "De gratis podcastspeler zonder reclame die uw privacy respecteert. Krijg toegang tot miljoenen podcasts, voeg uw privé-RSS-feeds toe, download automatisch afleveringen om offline te beluisteren en stream via Android Auto of Chromecast. Geen account nodig: uw abonnementen en instellingen blijven op uw telefoon.",
     "podcast.visit": "Bezoek podcast.radiosphere.be ↗",
     "collection.desc": "Digitale beheerder voor fysieke collecties: cd’s, boeken, manga’s, videogames, dvd’s, Blu-rays, vinylplaten en nog veel meer.",
     "night.desc": "Beheerder van sfeerverlichting en circadiane cycli. Circadiaan-vriendelijk zonder cloud-tracking.",
@@ -398,7 +398,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.disclaimer": "Haftungsausschluss →",
     "radio.desc": "Alternative digitale Radioplattform. Für engagiertes, unabhängiges und kostenloses Radio! \n\nWillkommen bei der offiziellen Version von RadioSphere.be! Genießen Sie mehr als 70.000 Radiosender ohne Werbung und entdecken Sie unsere exklusive Funktion: die TimeBack Machine. Leistungsverbesserungen und allgemeine Optimierungen für ein perfektes Hörerlebnis.",
     "radio.visit": "Besuchen Sie radiosphere.be ↗",
-    "podcast.desc": "Das vollständige Audio-Ökosystem von Radio Sphere. Souveräne Erstellung, Bearbeitung und Verbreitung von Podcasts.",
+    "podcast.desc": "Der kostenlose, werbefreie Podcast-Player, der Ihre Privatsphäre schützt. Greifen Sie auf Millionen von Podcasts zu, fügen Sie private RSS-Feeds hinzu, laden Sie Episoden automatisch zum Offline-Hören herunter und streamen Sie über Android Auto oder Chromecast. Kein Konto erforderlich: Ihre Abonnements und Einstellungen bleiben auf Ihrem Telefon.",
     "podcast.visit": "Besuchen Sie podcast.radiosphere.be ↗",
     "collection.desc": "Digitaler Manager für physische Sammlungen: CDs, Bücher, Manga, Videospiele, DVDs, Blu-rays, Schallplatten und vieles mehr.",
     "night.desc": "Manager für Stimmungsbeleuchtung und zirkadiane Zyklen. Zirkadian-freundlich ohne Cloud-Tracking.",
