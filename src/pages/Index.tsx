@@ -4,6 +4,7 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import insudoseLogo from "@/assets/insudose-logo.jpg.asset.json";
 import insudoseApk from "@/assets/insudose-1.1.1.apk.asset.json";
 import collectionLogo from "@/assets/collection-sphere-logo.png.asset.json";
+import portrait from "@/assets/portrait-fm.png.asset.json";
 
 const FadeInOnScroll = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
   <motion.div
@@ -43,16 +44,30 @@ const Index = () => {
       <div className="max-w-4xl mx-auto px-6 py-16 lg:py-24 space-y-24">
 
         {/* Header */}
-        <motion.header initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: "easeOut" }} className="space-y-6 text-center md:text-left">
-          <div className="inline-block px-4 py-1.5 rounded-full bg-muted border border-border text-muted-foreground text-xs font-semibold uppercase tracking-widest">
-            {t("header.badge")}
+        <motion.header initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: "easeOut" }} className="relative text-center md:text-left">
+          <img
+            src={portrait.url}
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute right-[-164px] top-[-40px] hidden w-[500px] select-none md:block"
+            style={{
+              maskImage: "linear-gradient(to right, transparent 0%, black 22%), linear-gradient(to bottom, black 52%, transparent 92%)",
+              maskComposite: "intersect",
+              WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 22%), linear-gradient(to bottom, black 52%, transparent 92%)",
+              WebkitMaskComposite: "source-in",
+            }}
+          />
+          <div className="relative z-10 space-y-6">
+            <div className="inline-block px-4 py-1.5 rounded-full bg-muted border border-border text-muted-foreground text-xs font-semibold uppercase tracking-widest">
+              {t("header.badge")}
+            </div>
+            <h1 className="text-5xl md:text-7xl font-black tracking-tighter leading-tight gradient-text">
+              Franck Malherbe
+            </h1>
+            <p className="text-xl md:text-2xl text-muted-foreground serif-italic font-medium max-w-2xl mx-auto md:mx-0 leading-snug">
+              {t("header.subtitle")}
+            </p>
           </div>
-          <h1 className="text-5xl md:text-7xl font-black tracking-tighter leading-tight gradient-text">
-            Franck Malherbe
-          </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground serif-italic font-medium max-w-2xl mx-auto md:mx-0 leading-snug">
-            {t("header.subtitle")}
-          </p>
         </motion.header>
 
         {/* Intro */}
