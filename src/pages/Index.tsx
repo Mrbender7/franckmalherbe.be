@@ -44,16 +44,16 @@ const Index = () => {
       <div className="max-w-4xl mx-auto px-6 py-16 lg:py-24 space-y-24">
 
         {/* Header */}
-        <motion.header initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: "easeOut" }} className="relative text-center md:text-left">
+        <motion.header initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: "easeOut" }} className="relative pb-16 text-center md:text-left">
           <img
             src={portrait.url}
             alt=""
             aria-hidden="true"
-            className="pointer-events-none absolute right-[-164px] top-[-40px] hidden w-[500px] select-none md:block"
+            className="pointer-events-none absolute right-[-120px] top-[-20px] hidden h-[360px] w-auto select-none md:block"
             style={{
-              maskImage: "linear-gradient(to right, transparent 0%, black 22%), linear-gradient(to bottom, black 52%, transparent 92%)",
+              maskImage: "linear-gradient(to right, transparent 0%, black 26%), linear-gradient(to bottom, black 45%, transparent 85%)",
               maskComposite: "intersect",
-              WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 22%), linear-gradient(to bottom, black 52%, transparent 92%)",
+              WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 26%), linear-gradient(to bottom, black 45%, transparent 85%)",
               WebkitMaskComposite: "source-in",
             }}
           />
