@@ -22,7 +22,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.disclaimer": "Décharge de responsabilité →",
 
     // RadioSphere
-    "radio.desc": "Plateforme de diffusion radio numérique alternative. Pour une radio engagée, indépendante et gratuite ! \n\nBienvenue sur la version officielle de RadioSphere.be ! Profitez de plus de 50 000 radios sans publicité et découvrez notre fonction exclusive : la TimeBack Machine. Amélioration des performances et optimisations globales pour une écoute parfaite.",
+    "radio.desc": "Plateforme de diffusion radio numérique alternative. Pour une radio engagée, indépendante et gratuite ! \n\nBienvenue sur la version officielle de RadioSphere.be ! Profitez de plus de 70 000 radios sans publicité et découvrez notre fonction exclusive : la TimeBack Machine. Amélioration des performances et optimisations globales pour une écoute parfaite.",
     "radio.visit": "Visiter radiosphere.be ↗",
 
     // Podcast
@@ -155,7 +155,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.download": "Download v1.1.1",
     "insudose.installGuide": "Installation guide (unknown sources) →",
     "insudose.disclaimer": "Disclaimer →",
-    "radio.desc": "Alternative digital radio broadcasting platform. For independent and committed radio.",
+    "radio.desc": "Alternative digital radio broadcasting platform. For committed, independent and free radio! \n\nWelcome to the official version of RadioSphere.be! Enjoy more than 70,000 ad-free radio stations and discover our exclusive feature: the TimeBack Machine. Performance improvements and overall optimisations for a perfect listening experience.",
     "radio.visit": "Visit radiosphere.be ↗",
     "podcast.desc": "The complete audio ecosystem of Radio Sphere. Sovereign podcast creation, editing and distribution.",
     "podcast.visit": "Visit podcast.radiosphere.be ↗",
@@ -274,7 +274,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.download": "Downloaden v1.1.1",
     "insudose.installGuide": "Installatiegids (onbekende bronnen) →",
     "insudose.disclaimer": "Vrijwaring →",
-    "radio.desc": "Alternatief digitaal radioplatform. Voor onafhankelijke en geëngageerde radio.",
+    "radio.desc": "Alternatief digitaal radioplatform. Voor geëngageerde, onafhankelijke en gratis radio! \n\nWelkom bij de officiële versie van RadioSphere.be! Geniet van meer dan 70.000 radiozenders zonder reclame en ontdek onze exclusieve functie: de TimeBack Machine. Betere prestaties en algemene optimalisaties voor een perfecte luisterervaring.",
     "radio.visit": "Bezoek radiosphere.be ↗",
     "podcast.desc": "Het complete audio-ecosysteem van Radio Sphere. Soevereine creatie, bewerking en distributie van podcasts.",
     "podcast.visit": "Bezoek podcast.radiosphere.be ↗",
@@ -393,7 +393,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "insudose.download": "Herunterladen v1.1.1",
     "insudose.installGuide": "Installationsanleitung (unbekannte Quellen) →",
     "insudose.disclaimer": "Haftungsausschluss →",
-    "radio.desc": "Alternative digitale Radioübertragungsplattform. Für unabhängiges und engagiertes Radio.",
+    "radio.desc": "Alternative digitale Radioplattform. Für engagiertes, unabhängiges und kostenloses Radio! \n\nWillkommen bei der offiziellen Version von RadioSphere.be! Genießen Sie mehr als 70.000 Radiosender ohne Werbung und entdecken Sie unsere exklusive Funktion: die TimeBack Machine. Leistungsverbesserungen und allgemeine Optimierungen für ein perfektes Hörerlebnis.",
     "radio.visit": "Besuchen Sie radiosphere.be ↗",
     "podcast.desc": "Das vollständige Audio-Ökosystem von Radio Sphere. Souveräne Erstellung, Bearbeitung und Verbreitung von Podcasts.",
     "podcast.visit": "Besuchen Sie podcast.radiosphere.be ↗",

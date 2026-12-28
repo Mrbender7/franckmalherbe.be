@@ -1,5 +1,6 @@
-import { createContext, useContext, useState, useCallback, type ReactNode } from "react";
+import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react";
 import { translations, type Lang } from "./translations";
+import { detectLang } from "./detectLang";
 
 interface LanguageContextType {
   lang: Lang;
@@ -12,8 +13,13 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const [lang, setLangState] = useState<Lang>(() => {
     const saved = localStorage.getItem("lang") as Lang;
-    return saved && translations[saved] ? saved : "fr";
+    if (saved && translations[saved]) return saved;
+    return detectLang(navigator.languages?.length ? navigator.languages : [navigator.language]);
   });
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   const setLang = useCallback((l: Lang) => {
     setLangState(l);
