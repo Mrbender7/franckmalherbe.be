@@ -227,6 +227,17 @@ const Index = () => {
               contact@franckmalherbe.be
             </a>
           </div>
+          <a
+            href="https://play.google.com/store/apps/dev?id=7736924092420981832"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-xs font-medium text-muted-foreground hover:text-primary transition-colors"
+          >
+            <svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor">
+              <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302c.774.387.774 1 0 1.387l-2.302 2.302-2.533-2.533 2.533-2.458zM5.864 2.658L16.8 8.991l-2.302 2.302-8.635-8.635z"/>
+            </svg>
+            {t("footer.developer")}
+          </a>
           <img src="/logo.png" alt="Franck Malherbe" className="w-16 h-16 rounded-xl opacity-80" />
           <p className="text-xs text-muted-foreground/60">{t("footer.copy")}</p>
         </footer>

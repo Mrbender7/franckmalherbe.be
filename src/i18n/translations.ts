@@ -47,6 +47,7 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     // Footer
     "footer.contact": "Échanges professionnels uniquement",
+    "footer.developer": "Page développeur Google Play",
     "footer.copy": "© 2026 — Franck Malherbe — Liège, Belgique",
 
     // Disclaimer page
@@ -170,6 +171,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "privacy.title": "Privacy & Responsibility",
     "privacy.text": "I commit to not collecting any health or browsing data through this site or my applications. All APKs provided are digitally signed. The user assumes responsibility for installing third-party sources.",
     "footer.contact": "Professional inquiries only",
+    "footer.developer": "Google Play developer page",
     "footer.copy": "© 2026 — Franck Malherbe — Liège, Belgium",
     "disclaimer.back": "← Back to home",
     "disclaimer.title": "Disclaimer",
@@ -289,6 +291,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "privacy.title": "Privacy & Verantwoordelijkheid",
     "privacy.text": "Ik verbind mij ertoe geen gezondheids- of navigatiegegevens te verzamelen via deze site of mijn applicaties. Alle aangeboden APK's zijn digitaal ondertekend. De gebruiker neemt de verantwoordelijkheid op zich voor de installatie van bronnen van derden.",
     "footer.contact": "Alleen professionele contacten",
+    "footer.developer": "Google Play-developerpagina",
     "footer.copy": "© 2026 — Franck Malherbe — Luik, België",
     "disclaimer.back": "← Terug naar startpagina",
     "disclaimer.title": "Vrijwaring",
@@ -408,6 +411,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     "privacy.title": "Datenschutz & Verantwortung",
     "privacy.text": "Ich verpflichte mich, keine Gesundheits- oder Navigationsdaten über diese Website oder meine Anwendungen zu sammeln. Alle bereitgestellten APKs sind digital signiert. Der Benutzer übernimmt die Verantwortung für die Installation von Drittanbieterquellen.",
     "footer.contact": "Nur berufliche Anfragen",
+    "footer.developer": "Google Play-Entwicklerseite",
     "footer.copy": "© 2026 — Franck Malherbe — Lüttich, Belgien",
     "disclaimer.back": "← Zurück zur Startseite",
     "disclaimer.title": "Haftungsausschluss",
