@@ -36,7 +36,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // Parcours
     "parcours.title": "Parcours",
     "parcours.subtitle": "Archives de l'État (depuis 2000)",
-    "parcours.p1": "Rigoureux gestionnaire de fonds d'archives, je mets mon expertise au service de la structuration et de la préservation de l'information, tant physique que numérique.",
+    "parcours.p1": "Gestionnaire de fonds d'archives, je mets mon expertise au service de la structuration et de la préservation de l'information, tant physique que numérique.",
     "parcours.p2_before": "En parallèle, je conçois des solutions logicielles souveraines. Ma philosophie : ",
     "parcours.p2_strong": "souveraineté locale",
     "parcours.p2_after": ", chiffrement AES et respect absolu de la vie privée.",
